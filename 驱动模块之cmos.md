@@ -109,3 +109,7 @@ $ cat /proc/coms
 ```
      COMS Real-Time Clock/Calendar: 13:4816 on MON, 27 AUG 2012
 ```
+
+
+3.1 驱动模块之字符设备
+3.3 驱动模块之串口
