@@ -34,3 +34,4 @@ Welcome to the kernelTools wiki!
 *   **[4.1 汇编](/tsuibin/kernelTools/wiki/4.1-%E6%B1%87%E7%BC%96)**
 *   **[4.2 Elf格式编程](/tsuibin/kernelTools/wiki/4.2-Elf%E6%A0%BC%E5%BC%8F%E7%BC%96%E7%A8%8B)**
 *   **[4.3 cat 命令的实现](/tsuibin/kernelTools/wiki/4.3-cat-%E5%91%BD%E4%BB%A4%E7%9A%84%E5%AE%9E%E7%8E%B0)**
+*   **[4.4 构建内核deb包](https://github.com/tsuibin/kernelTools/wiki/4.4-%E6%9E%84%E5%BB%BA%E5%86%85%E6%A0%B8deb%E5%8C%85)**
